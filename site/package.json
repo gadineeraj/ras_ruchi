@@ -1,0 +1,29 @@
+{
+  "name": "shruchi-site-2026",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "predev": "node scripts/build-assets.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/build-assets.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "assets": "node scripts/build-assets.mjs",
+    "fetch-figma": "node scripts/fetch-figma-assets.mjs"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^16.5.3",
+    "sharp": "^0.35.5",
+    "typescript": "^5"
+  }
+}

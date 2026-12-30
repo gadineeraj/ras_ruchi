@@ -1,0 +1,761 @@
+{
+ "2448:69": {
+  "layer": "Text SHRUCHI JAISWAL",
+  "w": 187,
+  "h": 24,
+  "top": 495,
+  "left": 2482,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "700",
+   "style": "Bold",
+   "size": "20px",
+   "lineHeight": "100%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#4C5E3E"
+  ]
+ },
+ "2460:113": {
+  "layer": "Text 10+",
+  "w": 187,
+  "h": 110,
+  "top": 1912,
+  "left": 3255,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "128px",
+   "lineHeight": "100%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#334922"
+  ],
+  "border": "0.25px"
+ },
+ "2460:115": {
+  "layer": "Text 100+",
+  "w": 260,
+  "h": 110,
+  "top": 1912,
+  "left": 3552,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "128px",
+   "lineHeight": "100%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#334922"
+  ],
+  "border": "0.25px"
+ },
+ "2472:191": {
+  "layer": "vrajbhoomi-online-clothing-kurtas-cottonkurta-kurti-classic76 2 Images",
+  "w": 1,
+  "h": 777,
+  "top": 2324,
+  "left": 2454,
+  "rotation": null,
+  "colors": []
+ },
+ "2490:18": {
+  "layer": "Text a collection of Ajrakh prints that gained nationwide popularity",
+  "w": 510,
+  "h": 90,
+  "top": 2888,
+  "left": 2523,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "38.13px",
+   "lineHeight": "119%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#EFE9DE",
+   "#000000"
+  ]
+ },
+ "2490:19": {
+  "layer": "Text Akaara",
+  "w": 330,
+  "h": 113.74,
+  "top": 2769.63,
+  "left": 2523,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Italic",
+   "size": "112.14px",
+   "lineHeight": "100%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#EFE9DE",
+   "#856403",
+   "#000000"
+  ],
+  "border": "0.4px"
+ },
+ "2533:64": {
+  "layer": "Group 24 Layout",
+  "w": 1,
+  "h": 472,
+  "top": 3444,
+  "left": 2454,
+  "rotation": null,
+  "colors": []
+ },
+ "2535:2": {
+  "layer": "Sari portrait with botanical curtain 2 Image",
+  "w": 678,
+  "h": 603,
+  "top": 664,
+  "left": 2584,
+  "rotation": null,
+  "colors": []
+ },
+ "2535:73": {
+  "layer": "Text To make it visible and tangible, we need",
+  "w": 408,
+  "h": 25,
+  "top": 841,
+  "left": 3277,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "24px",
+   "lineHeight": "119%",
+   "letterSpacing": "-1%"
+  },
+  "spans": [
+   {
+    "span": "Span (whitespace)",
+    "style": "Regular",
+    "size": "24px"
+   }
+  ],
+  "colors": [
+   "#334922"
+  ],
+  "border": "0.25px"
+ },
+ "2535:74": {
+  "layer": "Text light and material.",
+  "w": 573,
+  "h": 256.91,
+  "top": 893,
+  "left": 3170,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "700",
+   "style": "Bold Italic",
+   "size": "134.51px",
+   "lineHeight": "118.37px",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#FFFFFF",
+   "#856403"
+  ],
+  "border": "0.34px"
+ },
+ "2535:75": {
+  "layer": "Frame 5 Layout",
+  "w": 481,
+  "h": 257,
+  "top": 893,
+  "left": 3262,
+  "rotation": null,
+  "colors": []
+ },
+ "2563:5": {
+  "layer": "Text defining the visual and product identity of an emerging home brand",
+  "w": 734,
+  "h": 111,
+  "top": 4826,
+  "left": 2621,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "38.3px",
+   "lineHeight": "119%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#FFFFFF",
+   "#000000"
+  ]
+ },
+ "2579:17": {
+  "layer": "Bastar22new 1 Image",
+  "w": 1,
+  "h": 582,
+  "top": 3334,
+  "left": 2455,
+  "rotation": null,
+  "colors": []
+ },
+ "2586:178": {
+  "layer": "Text The",
+  "w": 160,
+  "h": 113,
+  "top": 4217,
+  "left": 2488,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "95.21px",
+   "lineHeight": "100%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#FFFFFF"
+  ],
+  "border": "0.46px"
+ },
+ "2586:182": {
+  "layer": "Text Yellow",
+  "w": 261,
+  "h": 113,
+  "top": 4217,
+  "left": 2956,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "95.21px",
+   "lineHeight": "100%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#FFFFFF"
+  ],
+  "border": "0.46px"
+ },
+ "2586:183": {
+  "layer": "Text Dwelling",
+  "w": 356,
+  "h": 113,
+  "top": 4217,
+  "left": 3525,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "95.21px",
+   "lineHeight": "100%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#FFFFFF"
+  ],
+  "border": "0.46px"
+ },
+ "2586:185": {
+  "layer": "Soft lake reflections beneath furniture 3 Image",
+  "w": 1,
+  "h": 769,
+  "top": 4184,
+  "left": 2454,
+  "rotation": null,
+  "colors": []
+ },
+ "2615:200": {
+  "layer": "Text Kaantha embroidery",
+  "w": 300,
+  "h": 28,
+  "top": 5667,
+  "left": 2529,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "24px",
+   "lineHeight": "119%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#334922"
+  ],
+  "border": "0.25px"
+ },
+ "2615:203": {
+  "layer": "Text Ikat weaving",
+  "w": 300,
+  "h": 28,
+  "top": 5667,
+  "left": 3046,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "24px",
+   "lineHeight": "119%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#334922"
+  ],
+  "border": "0.25px"
+ },
+ "2615:207": {
+  "layer": "Text Ajrakh block printing",
+  "w": 300,
+  "h": 28,
+  "top": 5667,
+  "left": 3563,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "24px",
+   "lineHeight": "119%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#334922"
+  ],
+  "border": "0.25px"
+ },
+ "2640:17": {
+  "layer": "20211022_140957 1 Image",
+  "w": 413,
+  "h": 463,
+  "top": 5182,
+  "left": 2529,
+  "rotation": null,
+  "colors": []
+ },
+ "2648:21": {
+  "layer": "IMG_8777 1 Image",
+  "w": 466,
+  "h": 413,
+  "top": 5182,
+  "left": 3563,
+  "rotation": "90°",
+  "colors": []
+ },
+ "2649:22": {
+  "layer": "20211113_124524 1 Image",
+  "w": 413,
+  "h": 466,
+  "top": 5182,
+  "left": 5117,
+  "rotation": null,
+  "colors": []
+ },
+ "2649:26": {
+  "layer": "05de9e161857769.63cc0c58ef475 1 Image",
+  "w": 414,
+  "h": 465,
+  "top": 5180,
+  "left": 4081,
+  "rotation": null,
+  "colors": []
+ },
+ "2652:100": {
+  "layer": "Text Tangaliya weaving",
+  "w": 300,
+  "h": 28,
+  "top": 5667,
+  "left": 5116,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "24px",
+   "lineHeight": "119%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#334922"
+  ],
+  "border": "0.25px"
+ },
+ "2652:102": {
+  "layer": "Text Kalamkari block printing",
+  "w": 300,
+  "h": 28,
+  "top": 5667,
+  "left": 4080,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "24px",
+   "lineHeight": "119%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#334922"
+  ],
+  "border": "0.25px"
+ },
+ "2652:98": {
+  "layer": "Text Sujani weaving",
+  "w": 300,
+  "h": 28,
+  "top": 5667,
+  "left": 6151,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "24px",
+   "lineHeight": "119%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#334922"
+  ],
+  "border": "0.25px"
+ },
+ "2655:106": {
+  "layer": "Text Screen printing",
+  "w": 300,
+  "h": 28,
+  "top": 5667,
+  "left": 4599,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "24px",
+   "lineHeight": "119%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#334922"
+  ],
+  "border": "0.25px"
+ },
+ "2655:107": {
+  "layer": "Text Rotary printing",
+  "w": 300,
+  "h": 28,
+  "top": 5667,
+  "left": 5634,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "24px",
+   "lineHeight": "119%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#334922"
+  ],
+  "border": "0.25px"
+ },
+ "2655:110": {
+  "layer": "20240813-DSC04171 1 Image",
+  "w": 412,
+  "h": 466,
+  "top": 5179,
+  "left": 5635,
+  "rotation": null,
+  "colors": []
+ },
+ "2655:111": {
+  "layer": "20240813-DSC04270 1 Image",
+  "w": 411,
+  "h": 465,
+  "top": 5180,
+  "left": 4600,
+  "rotation": null,
+  "colors": []
+ },
+ "2694:15": {
+  "layer": "Text All projects",
+  "w": 573,
+  "h": 256.91,
+  "top": 5977,
+  "left": 3395,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "700",
+   "style": "Bold Italic",
+   "size": "134.51px",
+   "lineHeight": "118.37px",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#FFFFFF",
+   "#856403"
+  ],
+  "border": "0.34px"
+ },
+ "2694:16": {
+  "layer": "Frame 8 Layout",
+  "w": 355,
+  "h": 257,
+  "top": 5977,
+  "left": 3553,
+  "rotation": null,
+  "colors": []
+ },
+ "2694:20": {
+  "layer": "83a95f2e-c84b-46a5-9139-6a9192249ce5_rw_1920 1 Image",
+  "w": 414,
+  "h": 466,
+  "top": 5182,
+  "left": 3046,
+  "rotation": null,
+  "colors": []
+ },
+ "2694:3": {
+  "layer": "e1 1 Image",
+  "w": 1,
+  "h": 699,
+  "top": 5939,
+  "left": 2454,
+  "rotation": null,
+  "colors": []
+ },
+ "2694:31": {
+  "layer": "Text Have an idea?",
+  "w": 783,
+  "h": 257,
+  "top": 6837,
+  "left": 2540,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "700",
+   "style": "Bold",
+   "size": "134.51px",
+   "lineHeight": "118.37px",
+   "letterSpacing": "-1%"
+  },
+  "spans": [
+   {
+    "span": "Span (idea?)",
+    "style": "Bold Italic",
+    "size": "134.51px"
+   }
+  ],
+  "colors": [
+   "#EFE9DE",
+   "#856403"
+  ],
+  "border": "0.34px"
+ },
+ "2694:36": {
+  "layer": "Text Let’s make it happen.",
+  "w": 547,
+  "h": 70,
+  "top": 7042,
+  "left": 2540,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "64px",
+   "lineHeight": "110.00000000000001%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#EFE9DE"
+  ]
+ },
+ "2701:55": {
+  "layer": "Asset 1aka cursor 1 Layout",
+  "w": 159,
+  "h": 201,
+  "top": 2346,
+  "left": 3933,
+  "rotation": null,
+  "colors": []
+ },
+ "2703:3385": {
+  "layer": "Layer 1 Layout",
+  "w": 145.09,
+  "h": 130.65,
+  "top": 3228,
+  "left": 3956,
+  "rotation": null,
+  "colors": [
+   "#9E0D0D"
+  ],
+  "border": "1px"
+ },
+ "2703:3734": {
+  "layer": "Asset 5tyd cursor2 1 Layout",
+  "w": 204,
+  "h": 200,
+  "top": 4217,
+  "left": 3937,
+  "rotation": null,
+  "colors": []
+ },
+ "2703:3890": {
+  "layer": "Asset 6ap cursor2 1 Layout",
+  "w": 176,
+  "h": 185,
+  "top": 5939,
+  "left": 3947,
+  "rotation": null,
+  "colors": []
+ },
+ "2703:3895": {
+  "layer": "Asset 7cnt cursor2 1 Layout",
+  "w": 158,
+  "h": 315,
+  "top": 6797,
+  "left": 3968,
+  "rotation": null,
+  "colors": []
+ },
+ "2707:4324": {
+  "layer": "Asset 1oo cursor 1 1 Layout",
+  "w": 62,
+  "h": 76,
+  "top": 1267,
+  "left": 3450,
+  "rotation": "-0.58°",
+  "colors": []
+ },
+ "2714:4389": {
+  "layer": "Text Etikoppaka toys",
+  "w": 300,
+  "h": 28,
+  "top": 5667,
+  "left": 6669,
+  "rotation": null,
+  "font": {
+   "family": "LT Remark",
+   "weight": "400",
+   "style": "Regular",
+   "size": "24px",
+   "lineHeight": "119%",
+   "letterSpacing": "-1%"
+  },
+  "colors": [
+   "#334922"
+  ],
+  "border": "0.25px"
+ },
+ "2714:4390": {
+  "layer": "IMG_6100 1 Image",
+  "w": 414,
+  "h": 466,
+  "top": 5182,
+  "left": 6669,
+  "rotation": null,
+  "colors": []
+ },
+ "2714:4394": {
+  "layer": "DSC00448 1 Image",
+  "w": 414,
+  "h": 466,
+  "top": 5182,
+  "left": 6151,
+  "rotation": null,
+  "colors": []
+ },
+ "2715:4439": {
+  "layer": "Asset 4gif 1 Layout",
+  "w": 122,
+  "h": 132,
+  "top": 1093,
+  "left": 4179,
+  "rotation": null,
+  "colors": []
+ },
+ "2715:4479": {
+  "layer": "Asset 6gif 1 Layout",
+  "w": 133,
+  "h": 234,
+  "top": 1029,
+  "left": 4538,
+  "rotation": null,
+  "colors": []
+ },
+ "2715:4578": {
+  "layer": "Asset 7gif 1 Layout",
+  "w": 170,
+  "h": 209,
+  "top": 1054,
+  "left": 3958,
+  "rotation": null,
+  "colors": []
+ },
+ "2715:4721": {
+  "layer": "Asset 9gif 1 Layout",
+  "w": 282,
+  "h": 382,
+  "top": 920,
+  "left": 4271,
+  "rotation": null,
+  "colors": []
+ },
+ "2715:4724": {
+  "layer": "Asset 10gif 1 Layout",
+  "w": 376,
+  "h": 565,
+  "top": 866,
+  "left": 4841,
+  "rotation": null,
+  "colors": []
+ },
+ "2715:4855": {
+  "layer": "Asset 11gif 1 Layout",
+  "w": 138,
+  "h": 213,
+  "top": 1045,
+  "left": 4706,
+  "rotation": null,
+  "colors": []
+ },
+ "2733:123": {
+  "layer": "Asset 2moon1 1 Layout",
+  "w": 48,
+  "h": 46,
+  "top": 537,
+  "left": 3830,
+  "rotation": "90°",
+  "colors": []
+ },
+ "2733:217": {
+  "layer": "Asset 3sun 1 Layout",
+  "w": 45,
+  "h": 48,
+  "top": 537,
+  "left": 3768,
+  "rotation": null,
+  "colors": []
+ }
+}
