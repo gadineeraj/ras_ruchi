@@ -89,6 +89,8 @@ export default function Home() {
               <More label="View Collection" x={68} y={2475 - 1794} w={169} color="var(--cream)" weight={400} />
             </Link>
 
+            {/* The strips of plain page above and below Daana keep Daana's cursor. */}
+            <div aria-hidden data-cursor="cursorDaana" className="abs" style={box(0, 2571, 1461, 3654 - 2571)} />
             <Link href="/work" data-cursor="cursorDaana" className="zone" style={{ top: u(2700), height: u(830) }}
               aria-label="Daana, a handcrafted collection of Tangaliya bed set and hand knotted rugs. View collection">
               <Outline name="daanaDesc" dy={2700} />
@@ -123,6 +125,9 @@ export default function Home() {
             <More label="View Collection" x={1182} y={5691 - 5409} w={169} color="var(--brown)" />
             <span className="ws nowrap" style={{ ...box(1117, 6066 - 5409), fontSize: u(18), color: "var(--brown)" }}>Fabric construction</span>
           </Link>
+
+          {/* The strip below All projects keeps its cursor until "Have an idea?" begins. */}
+          <div aria-hidden data-cursor="cursorAll" className="abs" style={box(0, 6108, 1461, 6267 - 6108)} />
 
           {/* Have an idea? */}
           <section data-cursor="cursorCta" className="cta abs" style={{ ...box(0, 6267, 1461, 422), background: "var(--gold)" }}>
