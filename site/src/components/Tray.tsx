@@ -8,7 +8,7 @@ import { assets, box, u, url } from "@/lib";
 // trackpad swipe and the arrow keys, and nudges once when it first comes into
 // view to show there is more.
 const TOP = 4649; // top of the tray on the page
-const HEIGHT = 603;
+const HEIGHT = 660; // room for five lines of caption under the tiles
 const PAGE = 1461;
 const MARGIN = 74;
 const STEP = 1034; // two tiles
