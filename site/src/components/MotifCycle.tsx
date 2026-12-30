@@ -5,13 +5,14 @@ import { assets, box, url } from "@/lib";
 
 // The live motif beside "light and material.": each motif shows for 1 s, then
 // cross-fades to the next over 0.5 s. Every motif is drawn at its Figma size
-// and stands on one base line just above "01 / The Approach" (y 896), growing
+// and stands on one base line (y 830), high enough above "01 / The Approach"
+// (y 896) to stay on the first screen of a laptop, growing
 // upward from there. They share the centre cx; one too wide for that moves
 // left until its right side sits on the `right` margin. They are drawn behind
 // the words. The bag (motif5) is the one exception to full size: it is too
 // large for the space beside the words, so SHRINK scales it until it clears them.
 const KEYS = ["motif0", "motif1", "motif2", "motif3", "motif4", "motif5"];
-export const MOTIF = { cx: 1300, base: 876, right: 1440, showMs: 1000, fadeMs: 500 };
+export const MOTIF = { cx: 1300, base: 830, right: 1440, showMs: 1000, fadeMs: 500 };
 
 const SHRINK: Record<string, number> = { motif5: 0.745 };
 
