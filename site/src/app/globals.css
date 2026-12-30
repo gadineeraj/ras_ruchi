@@ -43,15 +43,9 @@ img { display: block; }
 .ws { position: absolute; line-height: 1.173; letter-spacing: -0.01em; white-space: pre-line; font-weight: 400; }
 .ws.nowrap { white-space: nowrap; }
 .nav-link { letter-spacing: 0.37em; white-space: nowrap; color: var(--ink); }
-/* Header links: a soft shadow of the ink colour (20%) shows which one the mouse is on. */
-a.nav-link { isolation: isolate; }
-a.nav-link::before {
-  content: ""; position: absolute; z-index: -1; pointer-events: none; border-radius: 999px;
-  inset: calc(var(--u) * -11) calc(var(--u) * -13) calc(var(--u) * -11) calc(var(--u) * -18);
-  background: color-mix(in srgb, var(--ink) 20%, transparent); filter: blur(calc(var(--u) * 5));
-  opacity: 0; transition: opacity 0.2s ease;
-}
-a.nav-link:hover::before, a.nav-link:focus-visible::before { opacity: 1; }
+/* Header links: a slight shadow on the letters themselves shows which one the mouse is on. */
+a.nav-link { transition: text-shadow 0.2s ease; }
+a.nav-link:hover, a.nav-link:focus-visible { text-shadow: 0 calc(var(--u) * 1.5) calc(var(--u) * 3) color-mix(in srgb, var(--ink) 45%, transparent); }
 
 /* Outlined display type in a theme colour: the SVG is the mask. */
 .ink-mask { position: absolute; background-color: var(--ink-strong); mask: var(--src) center / 100% 100% no-repeat; -webkit-mask: var(--src) center / 100% 100% no-repeat; transition: background-color 0.3s ease; }
