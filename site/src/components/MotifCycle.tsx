@@ -7,8 +7,8 @@ import { assets, box, url } from "@/lib";
 // cross-fades to the next over 0.5 s. Each one has its own place and size,
 // measured from Shruchi's placement screenshots (Drive, "top motifs /
 // placement"): [key, x, y, width] in design pixels; the height follows from
-// the file's proportions. They are drawn in front of the words, as in the
-// screenshots, and in the order the screenshots were taken.
+// the file's proportions. They sit behind all the text (the page places this
+// before the hero's words), in the order the screenshots were taken.
 const MOTIFS: [string, number, number, number][] = [
   ["motifFigure", 1154, 277, 160],
   ["motifTassel", 1161, 519, 170],

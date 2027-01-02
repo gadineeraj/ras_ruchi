@@ -43,6 +43,7 @@ export default function Home() {
           <section aria-labelledby="hero-title">
             <h1 id="hero-title" className="sr-only">Shruchi Jaiswal, designer and creative</h1>
             <Photo name="hero" />
+            <MotifCycle />
             <p className="ws" style={{ ...box(822, 197, 392), fontSize: u(18), color: "var(--gold)" }}>
               A textile-led practice spanning{"\n"}
               <span style={{ fontWeight: 500 }}>Apparel, Home, Craft and Creative direction.</span>
@@ -54,7 +55,6 @@ export default function Home() {
               <Outline name="heroGold" />
               <footer className="ws nowrap" style={{ ...box(822, 606), fontSize: u(18), color: "var(--gold)" }}>-Anni Albers</footer>
             </blockquote>
-            <MotifCycle />
           </section>
 
           {/* 01 / The Approach */}
