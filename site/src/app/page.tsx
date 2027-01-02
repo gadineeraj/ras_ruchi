@@ -47,7 +47,6 @@ export default function Home() {
               A textile-led practice spanning{"\n"}
               <span style={{ fontWeight: 500 }}>Apparel, Home, Craft and Creative direction.</span>
             </p>
-            <MotifCycle />
             <blockquote>
               <p className="sr-only">To make it visible and tangible, we need light and material.</p>
               <Outline name="quoteLead" themed />
@@ -55,6 +54,7 @@ export default function Home() {
               <Outline name="heroGold" />
               <footer className="ws nowrap" style={{ ...box(822, 606), fontSize: u(18), color: "var(--gold)" }}>-Anni Albers</footer>
             </blockquote>
+            <MotifCycle />
           </section>
 
           {/* 01 / The Approach */}

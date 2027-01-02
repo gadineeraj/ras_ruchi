@@ -64,13 +64,18 @@ export const ASSETS = [
   v("2703:3734", "cursorTyd", "cursor", 204, 200),
   v("2703:3890", "cursorAll", "cursor", 176, 185),
   v("2703:3895", "cursorCta", "cursor", 158, 315),
-  // Hero motifs, left to right as they sit beside the page in Figma.
-  v("2715:4578", "motif0", "motif", 170, 209),
-  v("2715:4439", "motif1", "motif", 122, 132),
-  v("2715:4721", "motif2", "motif", 282, 382, "png"),
-  v("2715:4479", "motif3", "motif", 133, 234),
-  v("2715:4855", "motif4", "motif", 138, 213),
-  v("2715:4724", "motif5", "motif", 376, 565, "png"),
+  // Hero motifs. The first five are Figma layers; the "drive:" ones are Shruchi's
+  // PNGs from the Drive folder "top motifs", cropped to their painted area.
+  v("2715:4578", "motifTassel", "motif", 170, 209),
+  v("2715:4439", "motifPomegranate", "motif", 122, 132),
+  v("2715:4479", "motifBlueFlowers", "motif", 133, 234),
+  v("2715:4855", "motifRedFlowers", "motif", 138, 213),
+  v("2715:4724", "motifBag", "motif", 376, 565, "png"),
+  v("drive:fi", "motifFigure", "motif", 215, 743, "png"),
+  v("drive:ele", "motifElephant", "motif", 369, 260, "png"),
+  v("drive:cus", "motifCushion", "motif", 390, 381, "png"),
+  v("drive:pil", "motifBolster", "motif", 819, 319, "png"),
+  v("drive:carpet", "motifCarpet", "motif", 478, 792, "png"),
   // Light / dark switch icons.
   v("2733:217", "toggleSun", "icon", 45, 48),
   v("2733:123", "toggleMoon", "icon", 46, 48),
