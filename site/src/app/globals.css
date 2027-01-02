@@ -34,7 +34,7 @@ img { display: block; }
 /* The page is the Figma artboard: 1461 design pixels wide, every measure a
    multiple of --u, so it keeps Figma's proportions at any desktop width. */
 .frame { container-type: inline-size; width: 100%; }
-.page { --u: calc(100cqw / 1461); position: relative; width: 100%; overflow: hidden; background: var(--bg); transition: background-color 0.3s ease; }
+.page { --u: calc(100cqw / 1461); position: relative; width: 100%; overflow: clip; background: var(--bg); transition: background-color 0.3s ease; }
 .abs { position: absolute; }
 .fill { position: absolute; inset: 0; width: 100%; height: 100%; }
 .photo { object-fit: cover; }
@@ -42,6 +42,17 @@ img { display: block; }
 /* Work Sans text. Figma's "auto" line height for Work Sans is 1.173. */
 .ws { position: absolute; line-height: 1.173; letter-spacing: -0.01em; white-space: pre-line; font-weight: 400; }
 .ws.nowrap { white-space: nowrap; }
+/* Frozen top bar. The header makes no box of its own, so the bar sticks within
+   the whole page; the bar is 74 design pixels tall (30 above the name's
+   capitals, 30 below), and stops at 61 while the page is at the very top so it
+   does not cover the light / dark switch. */
+.site-header { display: contents; }
+.topbar { position: sticky; top: 0; z-index: 50; height: 0; }
+.topbar-fill {
+  position: absolute; left: 0; top: 0; width: 100%;
+  height: min(calc(var(--u) * 74), calc(var(--u) * 61 + var(--sy, 0px)));
+  background: var(--bg); transition: background-color 0.3s ease;
+}
 .nav-link { letter-spacing: 0.37em; white-space: nowrap; color: var(--ink); }
 /* Header links: a slight shadow on the letters themselves shows which one the mouse is on. */
 a.nav-link { transition: text-shadow 0.2s ease; }
